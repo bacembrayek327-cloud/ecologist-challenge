@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="theme-color" content="#123b2b">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore Saudi Arabian biodiversity and test your ecological species identification knowledge.">
+
+    <title>Ecologist Challenge | Saudi Wildlife</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a class="logo" href="#" onclick="showHome(); return false;">
+            <span class="logo-icon">🌿</span>
+            ECOLOGIST CHALLENGE
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#" onclick="showHome(); return false;">Home</a>
+            <a href="#" onclick="startGame(); return false;">Categories</a>
+            <a href="#" onclick="showAbout(); return false;">About</a>
+        </nav>
+
+    </header>
+
+    <main id="app" class="home-hero"></main>
+
+    <footer class="footer">
+        <strong>ECOLOGIST CHALLENGE</strong>
+        <p>Discover · Learn · Identify</p>
+        <span>Saudi Arabian Wildlife Edition</span>
+    </footer>
+
+    <script src="species-database.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

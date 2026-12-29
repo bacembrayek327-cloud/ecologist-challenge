@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Ecologist Challenge",
+  "short_name": "Ecologist",
+  "description": "Discover and identify Saudi Arabian wildlife.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5ee",
+  "theme_color": "#123b2b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
